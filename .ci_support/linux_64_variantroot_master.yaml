@@ -19,9 +19,9 @@ libxml2:
 python_min:
 - '3.10'
 target_platform:
-- linux-ppc64le
+- linux-64
 variant:
-- root_63604
+- root_master
 zlib:
 - '1'
 zstd:
