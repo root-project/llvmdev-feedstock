@@ -74,9 +74,7 @@ def main() -> None:
         case _:
             raise NotImplementedError(f"Recipe name {recipe_name} not known")
 
-    conda_build_config_text = (THIS_DIR.parent / "conda_build_config.yaml").read_text()
-    match = re.search(r"root_(6)(\d\d)(\d\d)", conda_build_config_text)
-    root_tag = f"v{match.group(1)}-{match.group(2)}-{match.group(3)}"
+    root_tag = "master"
     print(f"Using ROOT tag: {root_tag}")
 
     patch_files_dir = THIS_DIR / "root"
